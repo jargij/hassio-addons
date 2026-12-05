@@ -8,7 +8,7 @@ RUN \
 
 WORKDIR /tmp
 
-RUN wget https://raw.githubusercontent.com/Checkmk/checkmk/refs/heads/release/2.5.0p2/agents/check_mk_agent.openwrt && \
+RUN wget https://raw.githubusercontent.com/Checkmk/checkmk/refs/heads/release/2.5.0p22/agents/check_mk_agent.openwrt && \
     chmod +x check_mk_agent.openwrt && \
     mv check_mk_agent.openwrt /usr/local/bin/check_mk_agent
 
